@@ -1,0 +1,811 @@
+style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #0c274d;
+    line-height: 1.5;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #89799e, #a2a9b3);
+    color: rgb(71, 8, 88);
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #d1d5db;
+}
+
+/* CONTAINER */
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin: 45px 0 25px;
+}
+
+.section-title h2 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.section-title p {
+    color: #f3ecf3;
+}
+
+/* PRODUCT CARDS */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(64, 3, 76, 0.08);
+    transition: 0.25s;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(80, 3, 80, 0.14);
+}
+
+/* PHONE IMAGE */
+.image-box {
+    height: 290px;
+    background: #a558a5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* CARD CONTENT */
+.card-content {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.brand {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #5b0d5b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-card h3 {
+    font-size: 1.35rem;
+    margin: 5px 0 12px;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.features {
+    list-style: none;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.features li {
+    padding: 7px 0;
+    border-bottom: 1px solid #570658;
+    font-size: 0.92rem;
+}
+
+/* BUTTON */
+.btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: #c5c9d2;
+    color: rgb(150, 84, 156);
+    padding: 11px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #3e5b86;
+}
+
+/* COMPARISON TABLE */
+.table-wrapper {
+    margin: 25px 0 60px;
+    background: rgb(240, 238, 243);
+    border-radius: 18px;
+    overflow-x: auto;
+    box-shadow: 0 8px 25px rgba(127, 69, 69, 0.08);
+}
+
+table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+}
+
+caption {
+    text-align: left;
+    padding: 24px;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+th,
+td {
+    padding: 16px 14px;
+    text-align: center;
+    border-bottom: 1px solid #415e98;
+}
+
+th:first-child,
+td:first-child {
+    text-align: left;
+    font-weight: bold;
+}
+
+thead th {
+    background: #edeef2;
+    color: rgb(168, 114, 173);
+}
+
+tbody tr:hover td {
+    background: #265a8d;
+}
+
+/* FOOTER */
+footer {
+    background: #ffffff;
+    color: #8c72b7;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1050px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .image-box {
+        height: 330px;
+    }
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    padding: 50px 25px;
+
+    color: rgb(45, 10, 91);
+
+    background:
+        radial-gradient(circle at 10% 10%,
+            rgba(201, 104, 188, 0.2),
+            transparent 30%),
+
+        radial-gradient(circle at 90% 20%,
+            rgba(145, 106, 182, 0.2),
+            transparent 30%),
+
+        radial-gradient(circle at 50% 100%,
+            rgba(160, 88, 156, 0.1),
+            transparent 30%),
+
+        #994aaf;
+}
+
+
+/* =========================================
+   MAIN TITLE
+   ========================================= */
+
+body::before {
+    content: " PHONE SHOWCASE";
+
+    display: block;
+
+    text-align: center;
+
+    font-size: 42px;
+    font-weight: 900;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 50px;
+
+    color: white;
+
+    text-shadow:
+        0 0 10px #00d9ff,
+        0 0 25px #006eff,
+        0 0 50px #7c3aed;
+}
+
+
+/* =========================================
+   PHONE CARD
+   ========================================= */
+
+h2 {
+    width: 100%;
+    max-width: 1150px;
+
+    margin: 60px auto 0;
+
+    padding: 22px 28px;
+
+    border-radius: 25px 25px 0 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(196, 148, 148, 0.1),
+            rgba(192, 143, 143, 0.03)
+        );
+
+    backdrop-filter: blur(15px);
+
+    border:
+        1px solid rgba(255,255,255,0.15);
+
+    border-bottom: none;
+
+    font-size: 28px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.4);
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* glowing line */
+
+h2::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #00e5ff,
+            #2563eb,
+            #c1abd4,
+            #be6290
+        );
+
+    box-shadow:
+        0 0 15px #00e5ff;
+}
+
+
+/* =========================================
+   PHONE IMAGE
+   ========================================= */
+
+h2 + br + img,
+h2 + br + input[type="image"] {
+
+    display: block;
+
+    width: 300px !important;
+    height: 300px !important;
+
+    object-fit: contain;
+
+    margin: 0 auto;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(143, 91, 91, 0.1),
+            rgba(255,255,255,.02)
+        );
+
+    border-radius: 30px;
+
+    border:
+        1px solid rgba(255,255,255,.12);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.5),
+        inset 0 0 30px rgba(255,255,255,.04);
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+}
+
+
+/* image hover */
+
+h2 + br + img:hover,
+h2 + br + input[type="image"]:hover {
+
+    transform:
+        translateY(-12px)
+        scale(1.05);
+
+    box-shadow:
+        0 30px 70px rgba(0,0,0,.7),
+        0 0 30px rgba(0,212,255,.25);
+}
+
+
+/* =========================================
+   SPECIFICATION CARD
+   ========================================= */
+
+form {
+
+    width: 100%;
+    max-width: 1150px;
+
+    margin: 0 auto 40px;
+
+    padding: 30px;
+
+    border-radius: 0 0 25px 25px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(134, 83, 83, 0.08),
+            rgba(139, 80, 80, 0.025)
+        );
+
+    backdrop-filter: blur(20px);
+
+    border:
+        1px solid rgba(255,255,255,.12);
+
+    border-top: none;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.45);
+}
+
+
+/* =========================================
+   REMOVE BULLETS
+   ========================================= */
+
+form ul {
+    list-style: none;
+}
+
+
+/* =========================================
+   SPECIFICATION TITLE
+   ========================================= */
+
+form strong {
+
+    display: block;
+
+    margin-top: 18px;
+    margin-bottom: 8px;
+
+    color: #38bdf8;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   SPECIFICATION
+   ========================================= */
+
+form li {
+
+    padding: 14px 18px;
+
+    margin-bottom: 6px;
+
+    color: #dbeafe;
+
+    background:
+        rgba(148, 80, 80, 0.035);
+
+    border:
+        1px solid rgba(255,255,255,.05);
+
+    border-radius: 12px;
+
+    transition:
+        .3s ease;
+}
+
+
+/* =========================================
+   SPECIFICATION HOVER
+   ========================================= */
+
+form li:hover {
+
+    transform: translateX(8px);
+
+    background:
+        rgba(78, 150, 170, 0.1);
+
+    border-color:
+        rgba(56,189,248,.4);
+
+    color: white;
+
+    box-shadow:
+        0 0 20px rgba(56,189,248,.12);
+}
+
+
+/* =========================================
+   PHONE COLORS
+   ========================================= */
+
+/* iPhone */
+
+h2:nth-of-type(1) {
+    border-left: 5px solid #ffffff;
+}
+
+h2:nth-of-type(1)::after {
+    background:
+        linear-gradient(
+            90deg,
+            #ffffff,
+            #9ca3af
+        );
+}
+
+
+/* Samsung */
+
+h2:nth-of-type(2) {
+    border-left: 5px solid #8b5cf6;
+}
+
+h2:nth-of-type(2)::after {
+    background:
+        linear-gradient(
+            90deg,
+            #7c3aed,
+            #c084fc
+        );
+}
+
+
+/* VIVO */
+
+h2:nth-of-type(3) {
+    border-left: 5px solid #06b6d4;
+}
+
+h2:nth-of-type(3)::after {
+    background:
+        linear-gradient(
+            90deg,
+            #06b6d4,
+            #22d3ee
+        );
+}
+
+
+/* OPPO */
+
+h2:nth-of-type(4) {
+    border-left: 5px solid #f43f5e;
+}
+
+h2:nth-of-type(4)::after {
+    background:
+        linear-gradient(
+            90deg,
+            #f43f5e,
+            #fb7185
+        );
+}
+
+
+/* =========================================
+   PRICE
+   ========================================= */
+
+form li:last-child {
+
+    color: #facc15;
+
+    font-weight: 800;
+
+    border:
+        1px solid rgba(250,204,21,.25);
+
+    background:
+        rgba(250,204,21,.06);
+
+    box-shadow:
+        0 0 15px rgba(250,204,21,.05);
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 30px 12px;
+    }
+
+    body::before {
+        font-size: 27px;
+        letter-spacing: 2px;
+    }
+
+    h2 {
+        font-size: 21px;
+        padding: 18px;
+    }
+
+    h2 + br + img,
+    h2 + br + input[type="image"] {
+
+        width: 230px !important;
+        height: 230px !important;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    form li {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================
+   CUSTOM SCROLLBAR
+   ========================================= */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #4860a2;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background:
+        linear-gradient(
+            #06b6d4,
+            #2563eb,
+            #bcb8c7
+        );
+
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background:
+        linear-gradient(
+            #22d3ee,
+            #3b82f6,
+            #ae9bbe
+        );
+}
+
+
+/* =========================================
+   MAIN NAVIGATION
+   ========================================= */
+
+.main-nav {
+    background: rgba(12, 6, 24, 0.45);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.main-nav ul {
+    max-width: 1200px;
+    margin: 0 auto;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 14px 20px;
+}
+
+.main-nav a {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #f3ecf3;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    border-radius: 999px;
+    transition: 0.25s;
+}
+
+.main-nav a:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #00e5ff;
+}
+
+.main-nav a.active {
+    background: linear-gradient(90deg, #06b6d4, #2563eb);
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .main-nav ul { gap: 4px; padding: 10px; }
+    .main-nav a { padding: 8px 12px; font-size: 0.8rem; }
+}
+
+
+/* =========================================
+   ABOUT US PAGE
+   ========================================= */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 20px;
+}
+
+.info-card {
+    background: white;
+    border-radius: 18px;
+    padding: 26px 22px;
+    box-shadow: 0 8px 25px rgba(64, 3, 76, 0.08);
+    transition: 0.25s;
+}
+
+.info-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(80, 3, 80, 0.14);
+}
+
+.info-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #5b0d5b;
+}
+
+.info-card p {
+    font-size: 0.92rem;
+    color: #0c274d;
+}
+
+.intro-text {
+    max-width: 760px;
+    margin: 0 auto 40px;
+    text-align: center;
+    color: #f3ecf3;
+    font-size: 1.02rem;
+    line-height: 1.7;
+}
+
+.brand-badges {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 10px 0 60px;
+}
+
+.brand-badges span {
+    background: white;
+    color: #5b0d5b;
+    font-weight: bold;
+    padding: 10px 22px;
+    border-radius: 999px;
+    box-shadow: 0 8px 25px rgba(64, 3, 76, 0.08);
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   PRICE LIST PAGE
+   ========================================= */
+
+.price-table img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: #f4f6f8;
+    padding: 4px;
+}
+
+.price-table td.model-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+.price-table .amount {
+    font-weight: 800;
+    color: #facc15;
+}
+
+@media (max-width: 1050px) {
+    .info-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .info-grid { grid-template-columns: 1fr; }
+}
